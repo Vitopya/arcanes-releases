@@ -1,0 +1,37 @@
+name: Retour produit / Suggestion
+description: Partager votre ressenti, une amélioration UX ou une fonction souhaitée
+title: "[Retour] "
+labels: ["feedback", "beta-test"]
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: Domaine concerné
+      options:
+        - Première impression & Installation
+        - Ergonomie & Interface
+        - Lecture & Annotations
+        - Formulaires & Signatures
+        - Organisation de pages
+        - OCR & Numérisation
+        - Protection & Caviardage
+        - Autre
+    validations:
+      required: true
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Votre retour
+      description: Qu'est-ce qui fonctionne très bien ? Qu'est-ce qui vous a freiné ou manqué ?
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Plateforme testée
+      options:
+        - Windows
+        - macOS
+        - Les deux
+    validations:
+      required: true
