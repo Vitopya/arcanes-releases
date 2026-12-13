@@ -81,7 +81,7 @@ Rendez-vous dans l'onglet **[Releases](../../releases)** de ce dépôt pour réc
 
 ### macOS (Apple Silicon &amp; Intel · macOS 13+)
 
-1. Téléchargez **`Arcanes-1.0.0-mac-arm64.dmg`** (puces M1/M2/M3/M4) ou **`Arcanes-1.0.0-mac-x64.dmg`** (Intel, bientôt disponible).
+1. Téléchargez **`Arcanes-1.0.0-mac-arm64.dmg`** (puces M1/M2/M3/M4) ou **`Arcanes-1.0.0-mac-x64.dmg`** (Intel).
 2. Ouvrez le `.dmg` et glissez **Arcanes** dans le dossier **Applications**.
 3. **Note bêta (Gatekeeper)** : cette version de test n'est pas encore notarisée par Apple, donc macOS refuse le premier lancement. Fermez le message, ouvrez *Réglages Système → Confidentialité et sécurité*, descendez jusqu'à la ligne qui cite Arcanes, cliquez sur **Ouvrir quand même** et confirmez. Sur macOS 13 et 14, un **clic droit** sur Arcanes dans *Applications* → **Ouvrir** suffit aussi.
 4. Si macOS affiche que l'app « est endommagée », ouvrez le Terminal, lancez `xattr -dr com.apple.quarantine /Applications/Arcanes.app`, puis rouvrez Arcanes.
@@ -94,7 +94,7 @@ Rendez-vous dans l'onglet **[Releases](../../releases)** de ce dépôt pour réc
 | :--- | :--- | :--- |
 | `Arcanes-1.0.0-Setup-x64.exe` | Windows 10/11 (x64) | `e116f41237cba15adbc89aecd1f0e89d0104d7805a0c56c7c788e60875fc9ea7` |
 | `Arcanes-1.0.0-mac-arm64.dmg` | macOS Apple Silicon | `7ca0a2058960324a5e93e3f6be76c0fb11533209bfabae0105e7f92cd5151de3` |
-| `Arcanes-1.0.0-mac-x64.dmg` | macOS Intel | *(bientôt disponible)* |
+| `Arcanes-1.0.0-mac-x64.dmg` | macOS Intel | `960adb3eeaade15fe3a4853306e80922fefb0803b8b4599a56019895f38bd105` |
 
 Vérifier sur Windows (PowerShell) :
 
