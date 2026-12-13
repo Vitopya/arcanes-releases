@@ -70,7 +70,7 @@ Ce dépôt rassemble les versions distribuables officielles d'**Arcanes** pour W
 
 ## Téléchargement &amp; Installation
 
-Rendez-vous dans l'onglet **[Releases](../../releases/latest)** de ce dépôt pour récupérer l'installateur adapté à votre système.
+Rendez-vous dans l'onglet **[Releases](../../releases)** de ce dépôt pour récupérer l'installateur adapté à votre système.
 
 ### Windows 10 / 11 (64 bits)
 
@@ -81,9 +81,10 @@ Rendez-vous dans l'onglet **[Releases](../../releases/latest)** de ce dépôt po
 
 ### macOS (Apple Silicon &amp; Intel · macOS 13+)
 
-1. Téléchargez **`Arcanes-1.0.0-arm64.dmg`** (puces M1/M2/M3/M4) ou **`Arcanes-1.0.0-x64.dmg`** (Intel).
+1. Téléchargez **`Arcanes-1.0.0-mac-arm64.dmg`** (puces M1/M2/M3/M4) ou **`Arcanes-1.0.0-mac-x64.dmg`** (Intel, bientôt disponible).
 2. Ouvrez le `.dmg` et glissez **Arcanes** dans le dossier **Applications**.
-3. **Note bêta (Gatekeeper)** : cette version de test n'est pas encore notarisée. Au premier lancement, faites un **clic droit** sur Arcanes dans *Applications* → **Ouvrir** → confirmez **Ouvrir** (ou autorisez via *Réglages Système → Confidentialité et sécurité → Ouvrir quand même*).
+3. **Note bêta (Gatekeeper)** : cette version de test n'est pas encore notarisée par Apple, donc macOS refuse le premier lancement. Fermez le message, ouvrez *Réglages Système → Confidentialité et sécurité*, descendez jusqu'à la ligne qui cite Arcanes, cliquez sur **Ouvrir quand même** et confirmez. Sur macOS 13 et 14, un **clic droit** sur Arcanes dans *Applications* → **Ouvrir** suffit aussi.
+4. Si macOS affiche que l'app « est endommagée », ouvrez le Terminal, lancez `xattr -dr com.apple.quarantine /Applications/Arcanes.app`, puis rouvrez Arcanes.
 
 ---
 
@@ -92,8 +93,8 @@ Rendez-vous dans l'onglet **[Releases](../../releases/latest)** de ce dépôt po
 | Fichier | Plateforme | Empreinte SHA-256 |
 | :--- | :--- | :--- |
 | `Arcanes-1.0.0-Setup-x64.exe` | Windows 10/11 (x64) | `e116f41237cba15adbc89aecd1f0e89d0104d7805a0c56c7c788e60875fc9ea7` |
-| `Arcanes-1.0.0-arm64.dmg` | macOS Apple Silicon | *(publié lors du build macOS)* |
-| `Arcanes-1.0.0-x64.dmg` | macOS Intel | *(publié lors du build macOS)* |
+| `Arcanes-1.0.0-mac-arm64.dmg` | macOS Apple Silicon | `7ca0a2058960324a5e93e3f6be76c0fb11533209bfabae0105e7f92cd5151de3` |
+| `Arcanes-1.0.0-mac-x64.dmg` | macOS Intel | *(bientôt disponible)* |
 
 Vérifier sur Windows (PowerShell) :
 
@@ -104,7 +105,7 @@ Get-FileHash .\Arcanes-1.0.0-Setup-x64.exe -Algorithm SHA256
 Vérifier sur macOS (Terminal) :
 
 ```bash
-shasum -a 256 Arcanes-1.0.0-arm64.dmg
+shasum -a 256 Arcanes-1.0.0-mac-arm64.dmg
 ```
 
 ---
